@@ -1,1 +1,1 @@
-DeveloperExercise by &copy Azhar Javaid Abbasi
+DeveloperExercise by Azhar Javaid Abbasi
