@@ -2,6 +2,12 @@ This project contains the cross cuttings/common functionalities. Mainly, it cont
 
 ## Extensions
 
+### T.ToJson
+Converts the typed object into JSON using serialization
+
+### string.ToModelList<T>
+Converts the JSON into typed object using deserialization
+
 ### string.ConvertToApplicationRootPath
 This is used in couple of places. This basically converts a relative path to rooted path of the application. Paths starting with ~\ will be converted to path inside the application.
 
