@@ -2,9 +2,9 @@ Welcome to the DeveloperExercise wiki!
 
 Solution contains following projects
 
-* AirportsFeedReader.Common
-* AirportsFeedReader.Data
-* AirportsFeedReader.Foundation
-* AirportsFeedReader.Services
-* AirportsFeedReader.Tests
-* AirportsFeedReader.Web
+* [AirportsFeedReader.Common](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Common)
+* [AirportsFeedReader.Data](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Data)
+* [AirportsFeedReader.Foundation](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Foundation)
+* [AirportsFeedReader.Services](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Services)
+* [AirportsFeedReader.Tests](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Tests)
+* [AirportsFeedReader.Web](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Web)
