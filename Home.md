@@ -8,3 +8,6 @@ Solution contains following projects
 * [AirportsFeedReader.Services](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Services)
 * [AirportsFeedReader.Tests](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Tests)
 * [AirportsFeedReader.Web](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Web)
+
+Other Details:
+* [Dependency Injection](https://github.com/devsitecore/DeveloperExercise/wiki/Dependency Injection)
