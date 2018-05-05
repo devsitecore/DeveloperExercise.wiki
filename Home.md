@@ -10,4 +10,4 @@ Solution contains following projects
 * [AirportsFeedReader.Web](https://github.com/devsitecore/DeveloperExercise/wiki/AirportsFeedReader.Web)
 
 Other Details:
-* [Dependency Injection](https://github.com/devsitecore/DeveloperExercise/wiki/Dependency Injection)
+* [Dependency Injection](https://github.com/devsitecore/DeveloperExercise/wiki/Dependency_Injection)
